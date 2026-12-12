@@ -26,3 +26,13 @@ The distribution ZIP includes this source and a portable Git bundle. To work in 
     cd orion-work
 
 Then open index.html. This distribution also opens directly from the extracted folder.
+
+
+## 13–5 cosmic architecture
+
+Open [architecture.html](architecture.html) for a source-attributed interactive index to the thirteen-layer atlas and five-position observer route in Beth Jones / TGS:ATE's working theory. The page distinguishes established astronomy anchors from interpretive mappings and speculative hypotheses. It is an explanatory view, not a physical simulation or a change to the Field Atlas's existing navigation, state, or save model. The cross-repository game integration record is [here](https://github.com/enuminous/Orion-Game/blob/integration/cosmic-13-5-architecture/docs/COSMIC_13_5_ARCHITECTURE.md).
+
+
+## Neutron–Neuron Bridge
+
+Open [neutron-neuron.html](neutron-neuron.html) for the interactive Structural Gatekeeper explainer, proposed role correspondences, scientific precision constraints, and falsification tests. It links to the typed specification in [ORION-Game](https://github.com/enuminous/Orion-Game/blob/integration/cosmic-13-5-architecture/docs/NEUTRON_NEURON_FORMALIZATION.md).
