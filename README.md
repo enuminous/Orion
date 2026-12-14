@@ -1,5 +1,8 @@
 # ORION Field Atlas
 
+[Complete research network](https://github.com/enuminous/Observatory/blob/main/RESEARCH_NETWORK.md) · [Observe Unity Observatory](https://enuminous.github.io/Observatory/)
+
+
 A standalone, single-player spatial and temporal simulation inspired by the TGS:ATE ORION platform. Open **index.html** in a modern browser. The page contains the renderer, world, controls, and simulation. It runs directly over file:// with no installation, credentials, network or build step.
 
 ## Fly the atlas
