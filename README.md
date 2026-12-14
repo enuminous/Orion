@@ -29,3 +29,8 @@ The distribution ZIP includes this source and a portable Git bundle. To work in 
     cd orion-work
 
 Then open index.html. This distribution also opens directly from the extracted folder.
+
+
+## Research formalization
+
+- [ORION–EFMW-001: Eight-Point Witness Boundary and Information-Preserving Release](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) — source-attributed research specification; geometric and layer mappings remain hypotheses pending exact source construction and independent tests.
