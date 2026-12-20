@@ -34,3 +34,7 @@ Then open index.html. This distribution also opens directly from the extracted f
 ## Research formalization
 
 - [ORION–EFMW-001: Eight-Point Witness Boundary and Information-Preserving Release](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) — source-attributed research specification; geometric and layer mappings remain hypotheses pending exact source construction and independent tests.
+
+
+## Interpretive architecture addendum
+[Row 298 directional breath convention](docs/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) records shell-ward inhale and CRP-ward exhale. The local Field Atlas remains an independent prototype; the addendum does not claim canonical platform implementation or physical validation.
